@@ -54,10 +54,10 @@ a{color:inherit}
 .botao svg{width:20px;height:20px;flex:none}
 
 /* Redes e vídeo */
-.redes{display:flex;flex-wrap:wrap;gap:4px 26px}
-.redes a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500;text-decoration:none}
-.redes a:hover{text-decoration:underline;text-underline-offset:5px}
-.redes svg{width:26px;height:26px;flex:none}
+.redes{display:flex;gap:18px}
+.redes a{display:grid;place-items:center;width:52px;height:52px}
+.redes svg{width:34px;height:34px;transition:transform .2s}
+.redes a:hover svg{transform:scale(1.1)}
 .barra{background:#BFD1B7}
 .barra .faixa{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 26px}
 .caso video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
@@ -203,9 +203,6 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
   .longo,.abertura .acoes{display:none}
   .secao{padding-block:52px}
 
-  .barra .redes{width:100%;justify-content:center;gap:0 clamp(8px,11vw - 26px,26px)}
-  .redes a{gap:7px;font-size:.95rem}
-  .redes svg{width:23px;height:23px}
   .topo .faixa{grid-template-columns:auto auto;justify-content:center;gap:0 18px;padding-block:14px 6px}
   .topo .marca{grid-column:1/-1;justify-self:center;margin-bottom:4px}
   .topo nav div:first-child{grid-column:1;grid-row:2}
@@ -259,8 +256,7 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
   .galho.dir{right:0}
 }
 @media(max-width:350px){
-  .redes a,.topo nav a{font-size:.86rem}
-  .redes svg{width:20px;height:20px}
+  .topo nav a{font-size:.86rem}
   .topo .faixa,.topo nav div{column-gap:12px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
@@ -303,7 +299,7 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
 
 <div class="pagina">
 <div class="galho" aria-hidden="true"></div><div class="galho dir" aria-hidden="true"></div>
-<div class="barra"><div class="faixa"><nav class="redes" aria-label="Redes sociais"><a target="_blank" rel="noopener" href="https://www.instagram.com/studioerdestetica"><svg aria-hidden="true"><use href="#logo-instagram"/></svg>Instagram</a><a target="_blank" rel="noopener" href="https://www.tiktok.com/@studioerdesteticaa"><svg aria-hidden="true"><use href="#logo-tiktok"/></svg>TikTok</a><a target="_blank" rel="noopener" href="https://www.facebook.com/share/154DrLP79jd/"><svg aria-hidden="true"><use href="#logo-facebook"/></svg>Facebook</a></nav></div></div>
+<div class="barra"><div class="faixa"><nav class="redes" aria-label="Redes sociais"><a aria-label="Instagram" title="Instagram" target="_blank" rel="noopener" href="https://www.instagram.com/studioerdestetica"><svg aria-hidden="true"><use href="#logo-instagram"/></svg></a><a aria-label="TikTok" title="TikTok" target="_blank" rel="noopener" href="https://www.tiktok.com/@studioerdesteticaa"><svg aria-hidden="true"><use href="#logo-tiktok"/></svg></a><a aria-label="Facebook" title="Facebook" target="_blank" rel="noopener" href="https://www.facebook.com/share/154DrLP79jd/"><svg aria-hidden="true"><use href="#logo-facebook"/></svg></a></nav></div></div>
 
 <header class="topo"><div class="faixa">
   <a class="marca" href="#inicio" aria-label="Studio ERD Estética, início"><svg aria-hidden="true"><use href="#marca"/></svg></a>
