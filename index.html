@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-SpEXNApZxvkgreRLineRSk3cQvhnYhgBsLO6wmSNpsc='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' data:; frame-src https://www.google.com https://maps.google.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-fQ37C9fIqzsgu09iN3UoZnNyx++Sr3uPXNXPbxbyGQw='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' data:; frame-src https://www.google.com https://maps.google.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Studio ERD Estética | Drenagem linfática em Santo André</title>
 <meta name="description" content="Drenagem linfática, pós-operatório, criolipólise, intradermoterapia e terapia capilar com Rosa Velasquez no bairro Campestre, Santo André. Agende pelo WhatsApp.">
@@ -166,14 +166,9 @@ a{color:inherit}
 
 /* Contato */
 .contato{background:var(--salvia-clara)}
-.contato .faixa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(32px,5vw,72px)}
-.contato address{font-style:normal;margin:18px 0 22px;font-size:1.1rem}
-.mapa{width:100%;height:290px;border:0;border-radius:16px;background:var(--salvia)}
-.links{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:14px}
-.links a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:5px}
-form{display:grid;gap:18px;align-content:start}
-label{display:block;margin-bottom:6px;font-weight:500}
-input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px solid #8fa58d;border-radius:12px;background:#fff;color:var(--texto);font:400 1rem var(--corpo)}
+.contato .faixa{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);align-items:center;gap:32px clamp(32px,5vw,72px)}
+.contato address{font-style:normal;margin:20px 0 28px;font-size:1.15rem;line-height:1.75}
+.mapa{display:block;width:100%;height:420px;border:0;border-radius:24px;background:var(--salvia)}
 .rodape{background:#C6D6BE;color:#4A594F;font-size:.95rem;padding-bottom:96px}
 .privacidade{max-width:62ch}
 .privacidade summary{display:inline-block;padding:10px 16px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
@@ -246,9 +241,9 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
   .item a{justify-content:center;min-height:48px}
   .rosa .faixa{gap:28px}
   .rosa .bio{font-size:1.05rem}
-  .rosa .botao,form .botao,.filme .botao{width:100%}
+  .rosa .botao,.contato .botao,.filme .botao{width:100%}
   .filme{grid-template-columns:minmax(0,300px)}
-  .mapa{height:240px}
+  .mapa{height:320px}
   .rodape{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
 
   .zap{left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom));width:auto;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:600;text-decoration:none;background:#2F7F4F}
@@ -383,25 +378,15 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
   <div>
     <h2>Visite o studio no Campestre</h2>
     <address>Rua Marina, 764, Campestre<br>Santo André, SP, 09070-360<br>WhatsApp <a href="https://wa.me/5511930273970">(11) 93027-3970</a></address>
-    <iframe class="mapa" loading="lazy" title="Mapa: Rua Marina, 764, Santo André" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua+Marina,+764+-+Campestre,+Santo+Andre+-+SP,+09070-360&output=embed"></iframe>
-    <div class="links">
-      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Marina+764+Campestre+Santo+Andre+SP+09070-360">Como chegar</a>
-    </div>
+    <a class="botao" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Marina+764+Campestre+Santo+Andre+SP+09070-360">Como chegar</a>
   </div>
-  <form id="agenda">
-    <h2>Agende seu horário</h2>
-    <p>Preencha e a mensagem abre pronta no WhatsApp da Rosa.</p>
-    <div><label for="nome">Seu nome</label><input type="text" id="nome" autocomplete="name" required></div>
-    <div><label for="servico">Procedimento</label><select id="servico"></select></div>
-    <div><label for="turno">Melhor período</label><select id="turno"><option>Manhã</option><option>Tarde</option><option>Final do dia</option><option>Sábado</option></select></div>
-    <button class="botao"><svg aria-hidden="true"><use href="#zap"/></svg>Abrir no WhatsApp</button>
-  </form>
+  <iframe class="mapa" loading="lazy" title="Mapa: Rua Marina, 764, Santo André" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua+Marina,+764+-+Campestre,+Santo+Andre+-+SP,+09070-360&output=embed"></iframe>
 </div></section>
 </main>
 
 <footer class="rodape"><div class="faixa"><div class="marca"><svg aria-hidden="true"><use href="#marca"/></svg></div><span>© 2026 Studio ERD Estética, Rosa Velasquez</span>
   <details class="privacidade"><summary>Privacidade</summary>
-    <p>Este site não usa cookies próprios nem guarda seus dados. O que você escreve no formulário serve apenas para montar a mensagem, que só é enviada quando você confirma no WhatsApp.</p>
+    <p>Este site não usa cookies próprios nem guarda seus dados. Os botões abrem o WhatsApp com uma mensagem pronta, que só é enviada quando você confirma.</p>
     <p>As fontes e o mapa são carregados do Google, que pode receber dados técnicos da visita, como o endereço IP. WhatsApp e redes sociais seguem as próprias políticas de privacidade.</p>
     <p>As fotos e o vídeo de clientes são publicados com autorização. Para tirar dúvidas ou pedir a retirada de uma imagem, fale com Rosa Velasquez pelo WhatsApp (11) 93027-3970.</p>
   </details></div></footer>
@@ -432,7 +417,7 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
   const $ = id => document.getElementById(id);
   // api.whatsapp.com mantém os emojis; estão em código para não quebrar em nenhum editor.
   const link = texto => `https://api.whatsapp.com/send?phone=${WHATSAPP}&text=${encodeURIComponent(texto)}`;
-  const E = { brilho: '\u{2728}', folha: '\u{1F33F}', coracao: '\u{1F49A}', flor: '\u{1F338}', camera: '\u{1F4F8}', agenda: '\u{1F4C5}', pessoa: '\u{1F464}', relogio: '\u{1F552}', massagem: '\u{1F486}' };
+  const E = { brilho: '\u{2728}', folha: '\u{1F33F}', coracao: '\u{1F49A}', flor: '\u{1F338}', camera: '\u{1F4F8}', agenda: '\u{1F4C5}', massagem: '\u{1F486}' };
   const ola = `Olá, Rosa! Tudo bem? ${E.brilho}${E.folha}\n\n`;
   const fim = `\n\nQuais dias e horários você tem disponíveis? ${E.agenda}\nMuito obrigado(a)! ${E.flor}`;
   const mensagem = {
@@ -447,19 +432,11 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
       <a data-zap="${nome}" href="https://wa.me/${WHATSAPP}" aria-label="Agendar ${nome}">Agendar</a></div>`).join('')}
     </div></div>`).join('');
 
-  $('servico').innerHTML = ['Avaliação personalizada', ...PROCEDIMENTOS.flatMap(g => g[2].map(i => i[0]))]
-    .map(n => `<option>${n}</option>`).join('');
-
   document.querySelectorAll('[data-zap],[data-foto]').forEach(a => {
     const { zap, foto } = a.dataset;
     a.href = link(foto ? mensagem.foto(foto) : zap ? mensagem.assunto(zap) : mensagem.geral());
     a.target = '_blank';
     a.rel = 'noopener';
-  });
-
-  $('agenda').addEventListener('submit', e => {
-    e.preventDefault();
-    location.href = link(`${ola}Vim pelo site do *Studio ERD Estética* e gostaria de agendar um horário. ${E.coracao}\n\n${E.pessoa} *Nome:* ${$('nome').value.trim()}\n${E.massagem} *Procedimento:* ${$('servico').value}\n${E.relogio} *Melhor período:* ${$('turno').value}${fim}`);
   });
 
   // Comparador: um movimento curto na abertura mostra que dá para arrastar.
