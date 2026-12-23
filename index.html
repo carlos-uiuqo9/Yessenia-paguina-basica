@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-zH+BdNlGPFXyh6CIpzYJUHSm/TIGN0uReWUqCHMzW88='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' data:; frame-src https://www.google.com https://maps.google.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-gpTXqTEgtGIPTKmp+RqBq0/dZgqqJvww8Gy03b9slQQ='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' data:; frame-src https://www.google.com https://maps.google.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Studio ERD Estética | Drenagem linfática em Santo André</title>
 <meta name="description" content="Drenagem linfática, pós-operatório, criolipólise, intradermoterapia e terapia capilar com Rosa Velasquez no bairro Campestre, Santo André. Agende pelo WhatsApp.">
@@ -81,7 +81,12 @@ a{color:inherit}
 
 /* Abertura: spa com velas */
 .abertura{position:relative;z-index:2;overflow:hidden;background:#2a2118;color:#fff}
-.abertura .fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:75% 50%}
+.fundo{--x:.75;position:absolute;inset:0;overflow:hidden;container-type:size}
+/* A cena cobre a área como object-fit:cover, para a chama ficar sempre em cima da vela */
+.cena{--w:max(100cqw,178.77cqh);position:absolute;width:var(--w);aspect-ratio:2880/1611;left:calc((100cqw - var(--w))*var(--x));top:calc((100cqh - var(--w)/1.7877)/2)}
+.cena img{width:100%;height:100%}
+.cena video{position:absolute;left:71.007%;top:20.236%;width:16.458%;height:29.299%;object-fit:fill;pointer-events:none;opacity:0;transition:opacity .4s;-webkit-mask-image:radial-gradient(closest-side,#000 78%,#0000);mask-image:radial-gradient(closest-side,#000 78%,#0000)}
+.cena video.acesa{opacity:1}
 .abertura::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1c1711e6 0%,#1c1711b8 38%,#1c171133 68%,#1c171100 100%)}
 .abertura .faixa{display:flex;align-items:center;min-height:clamp(520px,40vw,700px);padding-block:56px}
 .abertura h1{font-size:clamp(3.4rem,6.6vw,6.4rem);line-height:1.02;font-weight:600}
@@ -203,7 +208,7 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
   .marca svg{height:122px}
 
   .abertura .faixa{min-height:0;padding-block:350px 40px}
-  .abertura .fundo{height:440px;object-position:82% 50%}
+  .fundo{--x:.82;bottom:auto;height:440px}
   .abertura::after{background:linear-gradient(180deg,#2a211800 0,#2a211800 250px,#2a2118 425px)}
   .abertura h1{font-size:clamp(3rem,15.5vw,4rem)}
   .destaque,.caso{margin-inline:-20px}
@@ -299,7 +304,7 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
 
 <main>
 <section class="abertura" id="inicio">
-  <img class="fundo" src="velas-nitida-1920.jpg" srcset="velas-nitida-1200.jpg 1200w, velas-nitida-1920.jpg 1920w, velas-nitida-2880.jpg 2880w" sizes="(max-width:640px) 790px, max(100vw, 930px)" alt="" fetchpriority="high">
+  <div class="fundo" id="fundo"><div class="cena"><img src="velas-nitida-1920.jpg" srcset="velas-nitida-1200.jpg 1200w, velas-nitida-1920.jpg 1920w, velas-nitida-2880.jpg 2880w" sizes="(max-width:640px) 790px, max(100vw, 930px)" alt="" fetchpriority="high"><video id="chama" muted loop playsinline preload="none" data-src="chama.mp4" aria-hidden="true" tabindex="-1"></video></div></div>
   <div class="faixa"><div>
     <h1>Drenagem <em>Linfática</em></h1>
     <div class="acoes"><a class="botao" data-zap="Drenagem linfática" href="https://wa.me/5511930273970"><svg aria-hidden="true"><use href="#zap"/></svg>Agendar no WhatsApp</a><a href="#resultados">Ver resultados</a></div>
@@ -503,6 +508,17 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
     if (!visivel) filme.pause();
     else if (!pausadoPelaPessoa) filme.play().catch(() => {});
   }, { threshold: .35 }).observe(filme);
+
+  // A chama da vela se move sobre a foto; sem vídeo ou com movimento reduzido, fica a foto.
+  const chama = $('chama');
+  chama.addEventListener('playing', () => chama.classList.add('acesa'));
+  if (!calmo) {
+    chama.src = chama.dataset.src;
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) chama.play().catch(() => {});
+      else chama.pause();
+    }).observe($('fundo'));
+  }
 
   if (calmo) document.querySelector('.caso video').pause();
 
