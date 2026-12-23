@@ -86,10 +86,7 @@ a{color:inherit}
 .abertura .faixa{display:flex;align-items:center;min-height:clamp(520px,40vw,700px);padding-block:56px}
 .abertura h1{font-size:clamp(3.4rem,6.6vw,6.4rem);line-height:1.02;font-weight:600}
 .abertura h1 em{display:block;font-weight:500;color:#C9DDBF}
-.abertura p{max-width:40ch;margin:24px 0 0;font-size:1.2rem;color:#F6EFE6}
-.pontos{display:grid;gap:10px;margin:26px 0 32px;font-weight:500}
-.pontos li{display:flex;align-items:center;gap:14px}
-.pontos li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:#C9DDBF}
+.abertura .acoes{margin-top:36px}
 .acoes{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
 .acoes a:last-child{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:6px}
 
@@ -205,12 +202,10 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
   .topo nav a{font-size:.95rem;padding:11px 0}
   .marca svg{height:122px}
 
-  .abertura .faixa{min-height:0;padding-block:236px 44px}
-  .abertura .fundo{height:340px;object-position:80% 50%}
-  .abertura::after{background:linear-gradient(180deg,#2a211800 0,#2a211800 130px,#2a2118 325px)}
+  .abertura .faixa{min-height:0;padding-block:350px 40px}
+  .abertura .fundo{height:440px;object-position:82% 50%}
+  .abertura::after{background:linear-gradient(180deg,#2a211800 0,#2a211800 250px,#2a2118 425px)}
   .abertura h1{font-size:clamp(3rem,15.5vw,4rem)}
-  .abertura p{margin-top:16px;font-size:1.08rem}
-  .pontos{margin:20px 0 0}
   .destaque,.caso{margin-inline:-20px}
   .destaque figcaption,.caso figcaption{padding-inline:20px}
   .comparar{aspect-ratio:1;border-radius:0}
@@ -304,11 +299,9 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
 
 <main>
 <section class="abertura" id="inicio">
-  <img class="fundo" src="velas.jpg" alt="" fetchpriority="high">
+  <picture><source media="(max-width:640px)" srcset="velas-celular.jpg"><img class="fundo" src="velas.jpg" alt="" fetchpriority="high"></picture>
   <div class="faixa"><div>
     <h1>Drenagem <em>Linfática</em></h1>
-    <p>Protocolos personalizados por Rosa Velasquez, no bairro Campestre, em Santo André.</p>
-    <ul class="pontos"><li>Redução do inchaço</li><li>Contorno do corpo</li><li>Mais leveza e bem-estar</li></ul>
     <div class="acoes"><a class="botao" data-zap="Drenagem linfática" href="https://wa.me/5511930273970"><svg aria-hidden="true"><use href="#zap"/></svg>Agendar no WhatsApp</a><a href="#resultados">Ver resultados</a></div>
   </div></div>
 </section>
