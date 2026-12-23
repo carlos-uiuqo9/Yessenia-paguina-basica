@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-2AurOBVwUpJdr++xTA/2U5mRH7E9JUFBBEAertmKs9c='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' data:; frame-src https://www.google.com https://maps.google.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Studio ERD Estética | Drenagem linfática em Santo André</title>
 <meta name="description" content="Drenagem linfática, pós-operatório, criolipólise, intradermoterapia e terapia capilar com Rosa Velasquez no bairro Campestre, Santo André. Agende pelo WhatsApp.">
@@ -151,6 +152,9 @@ form{display:grid;gap:18px;align-content:start}
 label{display:block;margin-bottom:6px;font-weight:500}
 input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px solid #8fa58d;border-radius:12px;background:#fff;color:var(--texto);font:400 1rem var(--corpo)}
 .rodape{background:#C6D6BE;color:#4A594F;font-size:.95rem;padding-bottom:96px}
+.privacidade{max-width:62ch}
+.privacidade summary{display:inline-block;padding:10px 16px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.privacidade p{margin-top:12px;text-align:left}
 .rodape .faixa{display:grid;justify-items:center;gap:20px;padding-top:44px;text-align:center}
 
 
@@ -240,13 +244,10 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-      <!-- Facebook Official Blue Gradient -->
       <linearGradient id="fb-logo-grad" x1="0%" y1="0%" x2="0%" y2="100%">
         <stop offset="0%" stop-color="#18ACFE" />
         <stop offset="100%" stop-color="#0163E0" />
       </linearGradient>
-
-      <!-- Instagram Official Multi-Color Gradient -->
       <radialGradient id="ig-logo-grad-warm" cx="25%" cy="100%" r="115%">
         <stop offset="0%" stop-color="#FFDD55" />
         <stop offset="28%" stop-color="#FF543E" />
@@ -377,7 +378,12 @@ input[type=text],select{width:100%;min-height:52px;padding:10px 14px;border:1px 
 </div></section>
 </main>
 
-<footer class="rodape"><div class="faixa"><div class="marca"><svg aria-hidden="true"><use href="#marca"/></svg></div><span>© 2026 Studio ERD Estética, Rosa Velasquez</span></div></footer>
+<footer class="rodape"><div class="faixa"><div class="marca"><svg aria-hidden="true"><use href="#marca"/></svg></div><span>© 2026 Studio ERD Estética, Rosa Velasquez</span>
+  <details class="privacidade"><summary>Privacidade</summary>
+    <p>Este site não usa cookies próprios nem guarda seus dados. O que você escreve no formulário serve apenas para montar a mensagem, que só é enviada quando você confirma no WhatsApp.</p>
+    <p>As fontes e o mapa são carregados do Google, que pode receber dados técnicos da visita, como o endereço IP. WhatsApp e redes sociais seguem as próprias políticas de privacidade.</p>
+    <p>As fotos e o vídeo de clientes são publicados com autorização. Para tirar dúvidas ou pedir a retirada de uma imagem, fale com Rosa Velasquez pelo WhatsApp (11) 93027-3970.</p>
+  </details></div></footer>
 </div>
 
 <a class="zap" data-zap="" href="https://wa.me/5511930273970" aria-label="Agendar no WhatsApp"><svg aria-hidden="true"><use href="#zap"/></svg><span>Agendar no WhatsApp</span></a>
