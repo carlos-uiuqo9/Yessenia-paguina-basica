@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-os3/ek7do5kVZ82+FYPhJ7CNuHNARqTnEpm3zjLnF70=' 'sha256-tyZwWxx988IY/9e2gH4ltEfUWbPgeSVtBp+FEKP35D0='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' data:; frame-src https://www.google.com https://maps.google.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-os3/ek7do5kVZ82+FYPhJ7CNuHNARqTnEpm3zjLnF70=' 'sha256-dqFLsvSwlauEk81PWWBQFZZYcGlwFA3AL3VhaqUuYEo='; style-src 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; media-src 'self' data:; frame-src https://www.google.com https://maps.google.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Studio ERD Estética | Drenagem linfática em Santo André</title>
 <meta name="description" content="Drenagem linfática, pós-operatório, criolipólise, intradermoterapia e terapia capilar com Rosa Velasquez no bairro Campestre, Santo André. Agende pelo WhatsApp.">
@@ -15,20 +15,22 @@
 <meta property="og:description" content="Drenagem linfática e estética avançada com Rosa Velasquez, no Campestre, Santo André.">
 <meta property="og:url" content="https://carlos-uiuqo9.github.io/Yessenia-paguina-basica/">
 <meta property="og:image" content="https://carlos-uiuqo9.github.io/Yessenia-paguina-basica/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="preload" href="letra-playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="letra-dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BeautySalon","name":"Studio ERD Estética","telephone":"+55 11 93027-3970","address":{"@type":"PostalAddress","streetAddress":"Rua Marina, 764","addressLocality":"Santo André","addressRegion":"SP","postalCode":"09070-360","addressCountry":"BR"},"sameAs":["https://www.instagram.com/studioerdestetica","https://www.tiktok.com/@studioerdesteticaa","https://www.facebook.com/share/154DrLP79jd/"]}
 </script>
 <style>
+@font-face{font-family:"DM Sans";font-weight:400 600;font-display:swap;src:url(letra-dm-sans.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Playfair Display";font-weight:500 600;font-display:swap;src:url(letra-playfair.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:500;font-display:swap;src:url(letra-playfair-italica.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
 :root{
   --verde:#4B6B54; --verde-escuro:#35503E; --salvia:#BFD1B7; --salvia-clara:#D7E3D0; --salvia-leve:#E8EFE3;
   --creme:#FCF3E9; --linho:#F3E5D7; --pessego:#E3B597; --pessego-claro:#F7DECD; --branco:#fff; --texto:#2E3D33;
   --titulo:"Playfair Display",Georgia,serif; --corpo:"DM Sans",system-ui,sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
 body{margin:0;font:17px/1.6 var(--corpo);color:var(--texto);background:var(--creme);overflow-x:clip}
 img{display:block;max-width:100%}
 h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
@@ -103,6 +105,14 @@ a{color:inherit}
 .topo nav a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;border-radius:2px;background:#C98A60;transform:scaleX(0);transition:transform .3s}
 .topo nav a:hover{color:#8F5530}
 .topo nav a:hover::after,.topo nav a:focus-visible::after{transform:scaleX(1)}
+
+/* Depois da abertura, o menu volta fixo e mais baixo; .topo guarda a altura para nada pular */
+.preso .faixa{position:fixed;z-index:14;top:0;left:0;right:0;width:100%;padding:8px 20px;background:var(--creme);box-shadow:0 1px 0 #35503E22,0 8px 24px #35503E14;animation:descer .3s ease-out}
+.preso .marca svg{width:150px}
+.preso nav a{font-size:1.25rem}
+@keyframes descer{from{transform:translateY(-100%)}}
+.pular{position:fixed;z-index:20;left:16px;top:-80px;padding:12px 20px;border-radius:10px;background:#fff;color:var(--verde-escuro);font-weight:600}
+.pular:focus{top:12px}
 
 /* Abertura: spa com velas */
 .abertura{position:relative;z-index:2;overflow:hidden;background:#2a2118;color:#fff}
@@ -182,9 +192,16 @@ a{color:inherit}
 .rosa .bio p+p{margin-top:16px}
 .rosa .bio{font-size:1.1rem}
 
+/* Passos */
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,60px);margin:48px 0 0;padding:0;list-style:none;counter-reset:p;text-align:left}
+.passos li{counter-increment:p;padding-top:20px;border-top:1.5px solid #ffffff40}
+.passos li::before{content:counter(p);display:block;font:500 2.8rem/1 var(--titulo);color:var(--pessego)}
+.passos h3{margin-top:12px}
+.passos p{margin-top:8px;color:#E8EFE3}
+
 /* Contato */
 .contato{position:relative;z-index:2;background:var(--verde-escuro);color:#fff}
-.contato .acoes{justify-content:center;margin-top:32px}
+.contato .acoes{justify-content:center;margin-top:44px}
 .contato .botao{min-height:58px;padding-inline:36px;background:#fff;color:var(--verde-escuro)}
 .contato .botao:hover{background:var(--salvia-clara)}
 .mapa{position:relative;z-index:2;display:block;width:100%;height:440px;border:0;background:var(--salvia)}
@@ -223,6 +240,7 @@ a{color:inherit}
   .rosa .faixa{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:640px){
+  html{scroll-padding-top:44px}
   body{font-size:16.5px}
   .longo{display:none}
   .secao{padding-block:52px}
@@ -234,6 +252,9 @@ a{color:inherit}
   .topo nav div{gap:clamp(10px,4.4vw,18px)}
   .topo nav a{font-size:clamp(.82rem,4.25vw,1.14rem);padding:11px 0}
   .marca svg{width:236px}
+  .preso .faixa{padding-block:2px}
+  .preso .marca{display:none}
+  .preso nav a{font-size:clamp(.82rem,4.25vw,1.14rem)}
 
   .abertura .faixa{min-height:0;padding-block:318px 40px}
   .etiqueta{margin-bottom:16px;background:#2a2118d9}
@@ -262,12 +283,16 @@ a{color:inherit}
   .caso:not(.alto) .foto:has(video){aspect-ratio:1}
   .ir{top:8px;right:8px}
 
-  #lista{margin-block:32px;gap:36px}
-  .trato{grid-template-columns:minmax(0,1fr)}
-  .trato>div{padding:18px 0 0}
-  .trato img,.trato:nth-child(n) img{order:-1;aspect-ratio:4/3;border-radius:56px 0}
-  .trato:nth-child(even) img{border-radius:0 56px}
-  .trato h3{font-size:1.5rem}
+  #lista{margin-block:32px;gap:28px}
+  .trato{grid-template-columns:38% minmax(0,1fr);gap:18px;align-items:start}
+  .trato>div{padding:0}
+  .trato img,.trato:nth-child(n) img{order:-1;height:auto;aspect-ratio:4/5;border-radius:36px 0}
+  .trato:nth-child(even) img{border-radius:0 36px}
+  .trato h3{font-size:1.3rem}
+  .passos{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:32px}
+  .passos li{display:grid;grid-template-columns:44px minmax(0,1fr)}
+  .passos li::before{grid-row:1/3}
+  .passos h3{margin-top:4px}
   .rosa .faixa{gap:28px}
   .rosa .bio{font-size:1.05rem}
   .botao{width:100%}
@@ -476,9 +501,10 @@ void main(){
 </script>
 <div class="pagina">
 <div class="galho" aria-hidden="true"></div><div class="galho dir" aria-hidden="true"></div>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <div class="barra"><div class="faixa"><nav class="redes" aria-label="Redes sociais"><a aria-label="Instagram" title="Instagram" target="_blank" rel="noopener" href="https://www.instagram.com/studioerdestetica"><svg aria-hidden="true"><use href="#logo-instagram"/></svg></a><a aria-label="TikTok" title="TikTok" target="_blank" rel="noopener" href="https://www.tiktok.com/@studioerdesteticaa"><svg aria-hidden="true"><use href="#logo-tiktok"/></svg></a><a aria-label="Facebook" title="Facebook" target="_blank" rel="noopener" href="https://www.facebook.com/share/154DrLP79jd/"><svg aria-hidden="true"><use href="#logo-facebook"/></svg></a></nav></div></div>
 
-<header class="topo"><div class="faixa">
+<header class="topo" id="topo"><div class="faixa">
   <a class="marca" href="#inicio" aria-label="Studio ERD Estética, início"><svg aria-hidden="true"><use href="#marca"/></svg></a>
   <nav aria-label="Principal">
     <div><a href="#resultados">Resultados</a><a href="#procedimentos">Procedimentos</a></div>
@@ -486,7 +512,7 @@ void main(){
   </nav>
 </div></header>
 
-<main>
+<main id="conteudo" tabindex="-1">
 <section class="abertura" id="inicio">
   <div class="fundo" id="fundo"><div class="cena"><img src="velas-nitida-1920.jpg" srcset="velas-nitida-1200.jpg 1200w, velas-nitida-1920.jpg 1920w, velas-nitida-2880.jpg 2880w" sizes="(max-width:640px) 790px, max(100vw, 930px)" alt="" fetchpriority="high"><video id="chama" muted loop playsinline preload="none" data-src="chama.mp4" aria-hidden="true" tabindex="-1"></video></div></div>
   <div class="faixa"><div>
@@ -542,7 +568,14 @@ void main(){
 <section class="secao centro" id="procedimentos"><div class="faixa">
   <h2>Procedimentos do studio</h2>
   <p class="intro">Tratamentos corporais, pós-operatórios e capilares, sempre com atendimento individual.</p>
-  <div id="lista"></div>
+  <div id="lista">
+    <article class="trato"><img src="ambiente-corporal.webp" alt="" loading="lazy"><div><h3>Drenagem linfática</h3><p>Manobras suaves e rítmicas que ativam o sistema linfático, reduzem a retenção de líquidos e trazem sensação de leveza.</p></div></article>
+    <article class="trato"><img src="ambiente-crio.webp" alt="" loading="lazy"><div><h3>Criolipólise, ultracavitação e LED</h3><p>Três tecnologias combinadas, com foco em gordura localizada e redução de medidas.</p></div></article>
+    <article class="trato"><img src="ambiente-massagem.webp" alt="" loading="lazy"><div><h3>Massagem modeladora</h3><p>Técnica para cintura, abdômen e flancos que estimula a circulação local e realça a definição.</p></div></article>
+    <article class="trato"><img src="ambiente-pos.webp" alt="" loading="lazy"><div><h3>Drenagem pós-operatória</h3><p>Protocolo delicado para apoiar a recuperação da cirurgia, aliviar o inchaço e ajudar a prevenir fibroses.</p></div></article>
+    <article class="trato"><img src="ambiente-ativos.webp" alt="" loading="lazy"><div><h3>Intradermoterapia corporal</h3><p>Aplicação de ativos direcionados para gordura localizada e volume abdominal, com protocolo sob medida.</p></div></article>
+    <article class="trato"><img src="ambiente-capilar.webp" alt="" loading="lazy"><div><h3>Terapia capilar e microagulhamento</h3><p>Estímulo folicular personalizado para fortalecer os fios, controlar a queda e recuperar a densidade.</p></div></article>
+  </div>
   <a class="botao" data-zap="Qual procedimento é indicado para mim" href="https://wa.me/5511930273970"><svg aria-hidden="true"><use href="#zap"/></svg>Descobrir o ideal para mim</a>
 </div></section>
 
@@ -558,7 +591,11 @@ void main(){
 
 <section class="secao contato centro" id="contato"><div class="faixa">
   <h2>Comece pela sua avaliação</h2>
-  <p class="intro">Conte para a Rosa o que você gostaria de cuidar. Ela orienta qual tratamento faz sentido para o seu caso.</p>
+  <ol class="passos">
+    <li><h3>Conte o que você quer cuidar</h3><p>Você escreve para a Rosa no WhatsApp e combina o dia e o horário.</p></li>
+    <li><h3>Faça a avaliação</h3><p>No studio, ela conhece a sua saúde, a sua rotina e os seus objetivos.</p></li>
+    <li><h3>Receba o seu protocolo</h3><p>Só depois ela define as técnicas e adapta cada sessão a você.</p></li>
+  </ol>
   <div class="acoes"><a class="botao" data-zap="Avaliação personalizada" href="https://wa.me/5511930273970"><svg aria-hidden="true"><use href="#zap"/></svg>Falar com a Rosa</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Marina+764+Campestre+Santo+Andre+SP+09070-360">Como chegar</a></div>
 </div></section>
 <iframe class="mapa" loading="lazy" title="Mapa: Rua Marina, 764, Santo André" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua+Marina,+764+-+Campestre,+Santo+Andre+-+SP,+09070-360&output=embed"></iframe>
@@ -569,26 +606,17 @@ void main(){
   <span>© 2026 Studio ERD Estética, Rosa Velasquez</span>
   <details class="privacidade"><summary>Privacidade</summary>
     <p>Este site não usa cookies próprios nem guarda seus dados. Os botões abrem o WhatsApp com uma mensagem pronta, que só é enviada quando você confirma.</p>
-    <p>As fontes e o mapa são carregados do Google, que pode receber dados técnicos da visita, como o endereço IP. WhatsApp e redes sociais seguem as próprias políticas de privacidade.</p>
+    <p>O mapa é carregado do Google, que pode receber dados técnicos da visita, como o endereço IP. WhatsApp e redes sociais seguem as próprias políticas de privacidade.</p>
     <p>As fotos e o vídeo de clientes são publicados com autorização. Para tirar dúvidas ou pedir a retirada de uma imagem, fale com Rosa Velasquez pelo WhatsApp (11) 93027-3970.</p>
   </details></div></footer>
 </div>
 
-<a class="zap" data-zap="" href="https://wa.me/5511930273970" aria-label="Agendar no WhatsApp"><svg aria-hidden="true"><use href="#zap"/></svg></a>
+<aside aria-label="Contato rápido"><a class="zap" data-zap="" href="https://wa.me/5511930273970" aria-label="Agendar no WhatsApp"><svg aria-hidden="true"><use href="#zap"/></svg></a></aside>
 
 <script>
 {
   // Para mudar o número, troque aqui e nos links wa.me do HTML.
   const WHATSAPP = '5511930273970';
-
-  const PROCEDIMENTOS = [
-    ['Drenagem linfática', 'ambiente-corporal.jpg', 'Manobras suaves e rítmicas que ativam o sistema linfático, reduzem a retenção de líquidos e trazem sensação de leveza.'],
-    ['Criolipólise, ultracavitação e LED', 'ambiente-crio.jpg', 'Três tecnologias combinadas, com foco em gordura localizada e redução de medidas.'],
-    ['Massagem modeladora', 'ambiente-massagem.jpg', 'Técnica para cintura, abdômen e flancos que estimula a circulação local e realça a definição.'],
-    ['Drenagem pós-operatória', 'ambiente-pos.jpg', 'Protocolo delicado para apoiar a recuperação da cirurgia, aliviar o inchaço e ajudar a prevenir fibroses.'],
-    ['Intradermoterapia corporal', 'ambiente-ativos.jpg', 'Aplicação de ativos direcionados para gordura localizada e volume abdominal, com protocolo sob medida.'],
-    ['Terapia capilar e microagulhamento', 'ambiente-capilar.jpg', 'Estímulo folicular personalizado para fortalecer os fios, controlar a queda e recuperar a densidade.'],
-  ];
 
   const $ = id => document.getElementById(id);
   // api.whatsapp.com mantém os emojis; estão em código para não quebrar em nenhum editor.
@@ -602,14 +630,25 @@ void main(){
     foto: s => `${ola}Vi o antes e depois no site do *Studio ERD Estética* e gostei muito! ${E.camera}${E.coracao}\n\n${E.massagem} *Tratamento:* ${s}\n\nPode me contar como funciona?${fim}`,
   };
 
-  $('lista').innerHTML = PROCEDIMENTOS.map(([nome, foto, texto]) => `
-    <article class="trato"><img src="${foto}" alt="" loading="lazy"><div><h3>${nome}</h3><p>${texto}</p></div></article>`).join('');
-
   document.querySelectorAll('[data-zap],[data-foto]').forEach(a => {
     const { zap, foto } = a.dataset;
     a.href = link(foto ? mensagem.foto(foto) : zap ? mensagem.assunto(zap) : mensagem.geral());
     a.target = '_blank';
     a.rel = 'noopener';
+  });
+
+  // Passada a abertura, o menu fica preso no alto da tela.
+  const topo = $('topo');
+  new IntersectionObserver(([e]) => {
+    const preso = !e.isIntersecting && e.boundingClientRect.top < 0;
+    if (preso === topo.classList.contains('preso')) return;
+    topo.style.minHeight = preso ? topo.offsetHeight + 'px' : '';
+    topo.classList.toggle('preso', preso);
+  }).observe($('inicio'));
+  addEventListener('resize', () => {
+    if (!topo.classList.contains('preso')) return;
+    topo.classList.remove('preso'); topo.style.minHeight = '';
+    topo.style.minHeight = topo.offsetHeight + 'px'; topo.classList.add('preso');
   });
 
   // Comparador: um movimento curto na abertura mostra que dá para arrastar.
