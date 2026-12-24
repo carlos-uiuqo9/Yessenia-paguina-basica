@@ -183,6 +183,7 @@ a{color:inherit}
 .trato h3{color:var(--verde-escuro);font-size:clamp(1.3rem,1.75vw,1.6rem)}
 .trato p{margin-top:10px;font-size:1rem;line-height:1.5}
 .trato:nth-child(4n+3) img,.trato:nth-child(4n+4) img{order:-1;border-radius:0 72px}
+.trato:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:50%}
 #procedimentos .botao{min-height:58px;padding-inline:32px}
 
 /* Rosa */
@@ -232,6 +233,7 @@ a{color:inherit}
   .provas .filme{width:min(370px,100%)}
   .destaque{width:100%}
   #lista{grid-template-columns:minmax(0,1fr)}
+  .trato:last-child:nth-child(odd){width:auto;justify-self:stretch}
   .trato>div{padding-inline:40px}
   .trato img{aspect-ratio:4/3}
   .trato:nth-child(odd) img{order:1;border-radius:72px 0}
@@ -571,11 +573,12 @@ void main(){
   <p class="intro">Tratamentos corporais, pós-operatórios e capilares, sempre com atendimento individual.</p>
   <div id="lista">
     <article class="trato"><img src="ambiente-corporal.webp" alt="" loading="lazy"><div><h3>Drenagem linfática</h3><p>Manobras suaves e rítmicas que ativam o sistema linfático, reduzem a retenção de líquidos e trazem sensação de leveza.</p></div></article>
-    <article class="trato"><img src="ambiente-crio.webp" alt="" loading="lazy"><div><h3>Criolipólise, ultracavitação e LED</h3><p>Três tecnologias combinadas, com foco em gordura localizada e redução de medidas.</p></div></article>
+    <article class="trato"><img src="procedimento-crio.webp" alt="Placas de criolipólise aplicadas nas costas" loading="lazy"><div><h3>Criolipólise, ultracavitação e LED</h3><p>Três tecnologias combinadas, com foco em gordura localizada e redução de medidas.</p></div></article>
     <article class="trato"><img src="ambiente-massagem.webp" alt="" loading="lazy"><div><h3>Massagem modeladora</h3><p>Técnica para cintura, abdômen e flancos que estimula a circulação local e realça a definição.</p></div></article>
     <article class="trato"><img src="ambiente-pos.webp" alt="" loading="lazy"><div><h3>Drenagem pós-operatória</h3><p>Protocolo delicado para apoiar a recuperação da cirurgia, aliviar o inchaço e ajudar a prevenir fibroses.</p></div></article>
-    <article class="trato"><img src="ambiente-ativos.webp" alt="" loading="lazy"><div><h3>Intradermoterapia corporal</h3><p>Aplicação de ativos direcionados para gordura localizada e volume abdominal, com protocolo sob medida.</p></div></article>
-    <article class="trato"><img src="ambiente-capilar.webp" alt="" loading="lazy"><div><h3>Terapia capilar e microagulhamento</h3><p>Estímulo folicular personalizado para fortalecer os fios, controlar a queda e recuperar a densidade.</p></div></article>
+    <article class="trato"><img src="procedimento-ativos.webp" alt="Aplicação de ativos na região abdominal" loading="lazy"><div><h3>Intradermoterapia corporal</h3><p>Aplicação de ativos direcionados para gordura localizada e volume abdominal, com protocolo sob medida.</p></div></article>
+    <article class="trato"><img src="procedimento-capilar.webp" alt="Aplicação no couro cabeludo" loading="lazy"><div><h3>Terapia capilar</h3><p>Estímulo folicular personalizado para fortalecer os fios, controlar a queda e recuperar a densidade.</p></div></article>
+    <article class="trato"><img src="procedimento-micro.webp" alt="Caneta de microagulhamento aplicada no rosto" loading="lazy"><div><h3>Microagulhamento</h3><p>Microperfurações controladas que estimulam a renovação e o colágeno da pele.</p></div></article>
   </div>
   <a class="botao" data-zap="Qual procedimento é indicado para mim" href="https://wa.me/5511930273970"><svg aria-hidden="true"><use href="#zap"/></svg>Descobrir o ideal para mim</a>
 </div></section>
