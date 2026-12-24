@@ -56,15 +56,18 @@ a{color:inherit}
 .botao:hover{background:#226540}
 .botao svg{width:20px;height:20px;flex:none}
 
-/* Entrada: a flor se desenha, o nome aparece e a cortina sobe. Só CSS, para nunca prender a página. */
-.entrada{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--verde-escuro);color:#fff;cursor:pointer;animation:subir .75s cubic-bezier(.7,0,.25,1) 2.1s both}
-.entrada svg{width:min(74vw,560px);height:auto;overflow:visible}
+/* Entrada: a flor se desenha, o nome aparece e a tela se abre em círculo a partir do centro. Só CSS, para nunca prender a página. */
+@property --furo{syntax:"<percentage>";inherits:false;initial-value:-2%}
+.entrada{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--verde-escuro);color:#fff;cursor:pointer;-webkit-mask-image:radial-gradient(circle farthest-corner,#0000 var(--furo),#000 calc(var(--furo) + 1%));mask-image:radial-gradient(circle farthest-corner,#0000 var(--furo),#000 calc(var(--furo) + 1%));animation:abrir 1.3s cubic-bezier(.55,.05,.45,1) 2.1s both}
+.entrada svg{width:min(74vw,560px);height:auto;overflow:visible;animation:sumir .35s ease-in 1.95s both}
 .entrada path[pathLength]{stroke-dasharray:1;animation:desenhar 1.15s ease-in-out .15s both}
 .entrada .nome{animation:surgir .7s ease-out .95s both}
-.entrada.fora{animation:subir .45s cubic-bezier(.7,0,.25,1) both}
+.entrada.fora{animation:abrir .6s cubic-bezier(.6,0,.3,1) both}
+.entrada.fora svg{animation:sumir .15s ease-in both}
 @keyframes desenhar{from{stroke-dashoffset:1;opacity:0}12%{opacity:1}to{stroke-dashoffset:0}}
 @keyframes surgir{from{opacity:0;transform:translateX(-10px)}}
-@keyframes subir{to{transform:translateY(-101%);visibility:hidden}}
+@keyframes sumir{to{opacity:0;transform:scale(1.08)}}
+@keyframes abrir{to{--furo:101%;visibility:hidden}}
 
 /* Redes e vídeo */
 .redes{display:flex;gap:18px}
